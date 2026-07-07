@@ -12,7 +12,7 @@ st.set_page_config(
     page_icon="🤖", 
     layout="centered",
     )
-st.title("🧠 Gen AI Chatbot")
+st.title("🧠 Gen AI Cloud Chatbot")
 
 # Initialize chat history
 if "chat_history" not in st.session_state:
